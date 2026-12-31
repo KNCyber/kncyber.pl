@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 DTSTAMP:20261112T171500Z
-UID:cd90e02e-2af8-447d-83b9-14eb8569b868
+UID:0bf2901a-d127-49b3-a7b2-a2ebc4848562
 DTSTART;TZID=Europe/Warsaw:20261126T181500
 DTEND;TZID=Europe/Warsaw:20261126T201500
 SUMMARY:Jak wykryć i zablokować prawie 400 tysięcy przestępczych domen
@@ -34,7 +34,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261029T171500Z
-UID:e66afd28-1a47-4374-83b2-02ff15af29bb
+UID:7b69bdd6-09ac-402b-84af-759b3159b191
 DTSTART;TZID=Europe/Warsaw:20261112T181500
 DTEND;TZID=Europe/Warsaw:20261112T201500
 SUMMARY:Web Exploitation + SpookyCTF
@@ -43,7 +43,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261022T161500Z
-UID:e83a107c-6806-4bda-8dc6-6998081d9d65
+UID:eb4811de-0aca-457d-a3aa-c74ca7946df0
 DTSTART;TZID=Europe/Warsaw:20261105T181500
 DTEND;TZID=Europe/Warsaw:20261105T201500
 SUMMARY:Program CVE od kuchni oraz czemu CERT Polska ma swoje Bug Bounty
@@ -52,7 +52,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261015T161500Z
-UID:68bdf206-8aba-4d1c-b8b1-3bf9bf5e1920
+UID:176accab-f070-427f-9b40-62dffa33666c
 DTSTART;TZID=Europe/Warsaw:20261029T181500
 DTEND;TZID=Europe/Warsaw:20261029T201500
 SUMMARY:Nie znam assembly, więc podrobiłem serwer
@@ -61,7 +61,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261008T161500Z
-UID:6f9b6b8d-b6b4-4d6e-9022-10a14f789cf2
+UID:7cac5be9-55c8-4148-91a9-27d6c3f7890b
 DTSTART;TZID=Europe/Warsaw:20261022T181500
 DTEND;TZID=Europe/Warsaw:20261022T201500
 SUMMARY:Systemy antypirackie w grach komputerowych i sposoby ich obchodzenia
@@ -70,7 +70,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261001T161500Z
-UID:a2413386-abd9-4267-a750-988e0e8b2bd0
+UID:986f1bbe-7de0-42fe-88fb-edb68ce592ba
 DTSTART;TZID=Europe/Warsaw:20261015T181500
 DTEND;TZID=Europe/Warsaw:20261015T201500
 SUMMARY:Wstęp do systemów operacyjnych i trochę specyficznie o linuxie
@@ -79,7 +79,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260924T161500Z
-UID:43456b24-8372-480e-8231-4fd2cb6a9557
+UID:96d995f5-5104-494b-96c5-974bf897177c
 DTSTART;TZID=Europe/Warsaw:20261008T181500
 DTEND;TZID=Europe/Warsaw:20261008T201500
 SUMMARY:Wprowadzenie do koła naukowego
@@ -88,7 +88,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260528T161500Z
-UID:278b6df5-0ab6-4587-ae5a-6994347463a4
+UID:d88e60de-dce6-4e17-9c6d-acfe2ae80e37
 DTSTART;TZID=Europe/Warsaw:20260611T181500
 DTEND;TZID=Europe/Warsaw:20260611T201500
 SUMMARY:Małpa z klawiaturą, czyli o fuzzingu słów kilka
@@ -97,7 +97,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260514T161500Z
-UID:3b9a324f-1341-4cd0-8579-b13fd8e5c83c
+UID:a99d04ee-62e0-46e1-900f-6efca09a28dc
 DTSTART;TZID=Europe/Warsaw:20260528T181500
 DTEND;TZID=Europe/Warsaw:20260528T201500
 SUMMARY:Praktyczne privilege escalation na Linuxie
@@ -106,7 +106,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20251127T171500Z
-UID:b6631c9f-6623-4f24-a98a-4e2464c73232
+UID:7eece434-c019-4952-92ac-fe63165254e0
 DTSTART;TZID=Europe/Warsaw:20251211T181500
 DTEND;TZID=Europe/Warsaw:20251211T201500
 SUMMARY:Jak dzieci kradną w sieci
@@ -115,7 +115,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20251103T171500Z
-UID:94df92b9-3e5d-47c9-b476-b52cbcef592b
+UID:0a2292c9-4eff-454c-9c41-903833076736
 DTSTART;TZID=Europe/Warsaw:20251117T181500
 DTEND;TZID=Europe/Warsaw:20251117T201500
 SUMMARY:Działalność CERT Polska od ogółu do szczegółu
@@ -124,7 +124,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20251020T161500Z
-UID:78cc91dd-f497-44a1-9954-7921606d4310
+UID:4b414914-0f15-4c37-8b35-9d3d6dab6641
 DTSTART;TZID=Europe/Warsaw:20251103T181500
 DTEND;TZID=Europe/Warsaw:20251103T201500
 SUMMARY:Jak nauczyliśmy się hakować karty miejskie?
@@ -133,7 +133,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20251009T161500Z
-UID:d38015c6-166b-4bec-bb6a-06259adcdbb9
+UID:ffe96ab7-bea1-4966-97da-505956d1ac5d
 DTSTART;TZID=Europe/Warsaw:20251023T181500
 DTEND;TZID=Europe/Warsaw:20251023T201500
 SUMMARY:Wstęp do koła, Nix
@@ -142,7 +142,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20250306T171500Z
-UID:f9364e9e-268e-4634-bff9-e52c4b93f603
+UID:e4280081-7f29-467b-b9db-b893d68ba48f
 DTSTART;TZID=Europe/Warsaw:20250320T181500
 DTEND;TZID=Europe/Warsaw:20250320T201500
 SUMMARY:CTF 101 - jak (i po co) zdobywać flagi
@@ -151,7 +151,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20241121T171500Z
-UID:03495c0f-74ec-4b4d-af80-ab29ecdd24e1
+UID:1c2e166a-827e-4bbe-ac80-5598de0c07da
 DTSTART;TZID=Europe/Warsaw:20241205T181500
 DTEND;TZID=Europe/Warsaw:20241205T201500
 SUMMARY:Burp V2 - Czyli ciąg dalszy podatności webowych
@@ -160,7 +160,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20241107T171500Z
-UID:0db6d107-12c0-4126-b63d-afc738fddf27
+UID:56796428-86d2-48ee-bd73-4bfb1d8ab91e
 DTSTART;TZID=Europe/Warsaw:20241121T181500
 DTEND;TZID=Europe/Warsaw:20241121T201500
 SUMMARY:Burp Suite w akcji: Podstawowe podatności webowe
@@ -169,7 +169,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20241024T161500Z
-UID:9d6b1c4d-652c-4114-ba38-ebc317ffbf2d
+UID:5135ee22-7038-4184-b9b1-ab98041a5465
 DTSTART;TZID=Europe/Warsaw:20241107T181500
 DTEND;TZID=Europe/Warsaw:20241107T201500
 SUMMARY:Praktyczny Linux (warsztaty)
@@ -178,7 +178,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20241010T161500Z
-UID:d02f32b1-b329-4312-bcad-eeffac23f1ee
+UID:161f1c65-f690-4044-a832-7859be4ee7ee
 DTSTART;TZID=Europe/Warsaw:20241024T181500
 DTEND;TZID=Europe/Warsaw:20241024T201500
 SUMMARY:Trochę o nas i trochę o Linuxie
@@ -187,7 +187,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231228T171500Z
-UID:1c1d632e-1f89-473d-b836-c7c6dbf41506
+UID:bd07a988-ac67-448f-be0c-9a652d5ac068
 DTSTART;TZID=Europe/Warsaw:20240111T181500
 DTEND;TZID=Europe/Warsaw:20240111T201500
 SUMMARY:Wprowadzenie do testowania aplikacji mobilnych
@@ -196,7 +196,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231130T171500Z
-UID:6235bf04-7302-405d-bd50-734017bda2d3
+UID:c9c907f9-5184-474b-adf1-6e72e1f6fe58
 DTSTART;TZID=Europe/Warsaw:20231214T181500
 DTEND;TZID=Europe/Warsaw:20231214T201500
 SUMMARY:Krótka historia o pewnym CTFie
@@ -205,7 +205,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231116T171500Z
-UID:b2b30a8b-17e8-4cb5-9523-48d03c985714
+UID:780bce22-6606-4c92-9682-4cd3191364a9
 DTSTART;TZID=Europe/Warsaw:20231130T181500
 DTEND;TZID=Europe/Warsaw:20231130T201500
 SUMMARY:Wstęp do exploitacji binarnej part 1
@@ -214,7 +214,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231102T171500Z
-UID:c990f846-7b14-46d9-a5b0-611b22add0db
+UID:29dbd4de-528b-4950-b762-9e23e281845f
 DTSTART;TZID=Europe/Warsaw:20231116T181500
 DTEND;TZID=Europe/Warsaw:20231116T201500
 SUMMARY:Przejmujemy system monitoringu
@@ -223,7 +223,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231019T161500Z
-UID:94d911d9-6bd6-401b-b62a-366d6def2e2f
+UID:263b975e-cfa8-436b-95b1-1b458877e647
 DTSTART;TZID=Europe/Warsaw:20231102T181500
 DTEND;TZID=Europe/Warsaw:20231102T201500
 SUMMARY:Czy komputery kwantowe zniszczą prywatność?
@@ -232,7 +232,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20231005T161500Z
-UID:09eab56b-dcee-4929-b504-efc8782f34fb
+UID:8f0b7dd7-4c55-4653-957a-ab0f57e5bed5
 DTSTART;TZID=Europe/Warsaw:20231019T181500
 DTEND;TZID=Europe/Warsaw:20231019T201500
 SUMMARY:Asembler dla początkujących
@@ -241,7 +241,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230511T161500Z
-UID:d305f49e-b8ff-438a-bfc6-a998cf350050
+UID:56fc4cbd-4b0c-4be0-a14f-43af77660643
 DTSTART;TZID=Europe/Warsaw:20230525T181500
 DTEND;TZID=Europe/Warsaw:20230525T201500
 SUMMARY:WhySoJava 0x2 - Serializacja i deserializacja w Java
@@ -250,7 +250,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230504T161500Z
-UID:01684d4c-e074-45b0-b45d-9bf7d584afc3
+UID:5dd458fc-7ca5-4815-b56e-b019692d587d
 DTSTART;TZID=Europe/Warsaw:20230518T181500
 DTEND;TZID=Europe/Warsaw:20230518T201500
 SUMMARY:WhySoJava 0x1 - Serializacja i deserializacja w Java
@@ -259,7 +259,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230427T161500Z
-UID:44d5666e-9f29-48b7-a026-e747fb124bac
+UID:1405e247-2a71-44c8-b6ec-0b2d11ec44ec
 DTSTART;TZID=Europe/Warsaw:20230511T181500
 DTEND;TZID=Europe/Warsaw:20230511T201500
 SUMMARY:Potężny shell czyli Windows Powershell w akcji
@@ -268,7 +268,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230413T161500Z
-UID:1f8679b1-0cfd-4e1d-a526-008ded3e8464
+UID:c545d876-e9aa-41e7-b2a7-2302ba831226
 DTSTART;TZID=Europe/Warsaw:20230427T181500
 DTEND;TZID=Europe/Warsaw:20230427T201500
 SUMMARY:Reverse Engineering C++ binaries
@@ -277,7 +277,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230406T161500Z
-UID:cd149a95-d0da-446c-b484-b4e2bf96dea6
+UID:8c70923a-4b09-40bd-9f8b-1740d34ebc8c
 DTSTART;TZID=Europe/Warsaw:20230420T181500
 DTEND;TZID=Europe/Warsaw:20230420T201500
 SUMMARY:Gynvael Coldwind - AI buzz a Cybersecurity
@@ -286,7 +286,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230330T161500Z
-UID:c8b8b871-5aaa-43c9-8454-38fdd1ec3552
+UID:65c6b816-0d84-4cdc-aefe-a0021e42e785
 DTSTART;TZID=Europe/Warsaw:20230413T181500
 DTEND;TZID=Europe/Warsaw:20230413T201500
 SUMMARY:Wykrywanie fałszywych opinii na google maps
@@ -295,7 +295,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230323T171500Z
-UID:d9bb3b2f-eb02-48ce-b32b-e22c52854713
+UID:0227c1b2-b7ea-481b-a854-e032e03006d0
 DTSTART;TZID=Europe/Warsaw:20230406T181500
 DTEND;TZID=Europe/Warsaw:20230406T201500
 SUMMARY:Praktyczne ataki na warstwy sieciowe?
@@ -304,7 +304,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230316T171500Z
-UID:b521a125-b0bb-44bb-bf41-5c0f6fb68c6b
+UID:209d0d8c-9c9c-4425-a4d6-3e9244fce3cf
 DTSTART;TZID=Europe/Warsaw:20230330T181500
 DTEND;TZID=Europe/Warsaw:20230330T201500
 SUMMARY:Jak dostać roota na Philips Hue i co można z tym zrobić?
@@ -313,7 +313,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230309T171500Z
-UID:53ebd36e-8170-4f3b-8b36-6d5a67957861
+UID:a2da5bd4-0d31-4a6e-b5e6-c4ea7b6916ca
 DTSTART;TZID=Europe/Warsaw:20230323T181500
 DTEND;TZID=Europe/Warsaw:20230323T201500
 SUMMARY:Jak nauczyliśmy się hakować karty miejskie?
@@ -322,7 +322,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230302T171500Z
-UID:fa4cd1dc-ab5c-4dda-aaf2-e26100bc3eea
+UID:fec0ec50-c2c3-4a40-bac3-61f39b3b2cb1
 DTSTART;TZID=Europe/Warsaw:20230316T181500
 DTEND;TZID=Europe/Warsaw:20230316T201500
 SUMMARY:Prawie udane laby
@@ -331,7 +331,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20230223T171500Z
-UID:43c1ea26-6ded-4a98-be56-dee2c93078dc
+UID:382623be-07cb-4bc1-a227-e653781f05e4
 DTSTART;TZID=Europe/Warsaw:20230309T181500
 DTEND;TZID=Europe/Warsaw:20230309T201500
 SUMMARY:Jak działa internet?
@@ -340,7 +340,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20221222T171500Z
-UID:bf292095-5b0f-4448-8ef2-7d011e08c998
+UID:5e3d8e01-42de-4220-8b14-17b182423dae
 DTSTART;TZID=Europe/Warsaw:20230105T181500
 DTEND;TZID=Europe/Warsaw:20230105T201500
 SUMMARY:Intro to Docker
@@ -349,7 +349,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20221124T171500Z
-UID:b3a090c8-c42b-4555-8d64-59f9569a4cb4
+UID:de758083-1dc6-4aa2-bce5-e61a87c90529
 DTSTART;TZID=Europe/Warsaw:20221208T181500
 DTEND;TZID=Europe/Warsaw:20221208T201500
 SUMMARY:Intro to Vim
@@ -358,7 +358,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20221103T171500Z
-UID:250f1027-6a26-4dce-bdfc-9ae495c88720
+UID:42469765-213e-4e33-a3d5-35f2f3fd28d6
 DTSTART;TZID=Europe/Warsaw:20221117T181500
 DTEND;TZID=Europe/Warsaw:20221117T201500
 SUMMARY:Practical web hacking with burp and nmap
@@ -367,7 +367,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220926T161500Z
-UID:5e49a403-ae96-4b36-865d-b8995d3e8ce9
+UID:66d9097b-ca55-4b9a-a6a0-072e1370f6b1
 DTSTART;TZID=Europe/Warsaw:20221010T181500
 DTEND;TZID=Europe/Warsaw:20221010T201500
 SUMMARY:Intro to Linux
@@ -376,7 +376,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220919T161500Z
-UID:6738ed0e-abe5-4793-86fc-576f636b2c3a
+UID:6ad6bde6-2edb-402c-8722-697dfa734a56
 DTSTART;TZID=Europe/Warsaw:20221003T181500
 DTEND;TZID=Europe/Warsaw:20221003T201500
 SUMMARY:Intro to Linux
@@ -385,7 +385,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220524T161500Z
-UID:73f7b72b-76bf-4781-ac56-7b45838b85af
+UID:b02f7824-411d-489b-be28-f4eeee97cece
 DTSTART;TZID=Europe/Warsaw:20220607T181500
 DTEND;TZID=Europe/Warsaw:20220607T201500
 SUMMARY:Cloud Security Academy: Reference Security Architecture in Google Cloud
@@ -394,7 +394,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220512T161500Z
-UID:863ec1cf-52c7-4eb3-b27c-715bce9df379
+UID:bb017390-9bda-4691-921c-ec288aa1ce56
 DTSTART;TZID=Europe/Warsaw:20220526T181500
 DTEND;TZID=Europe/Warsaw:20220526T201500
 SUMMARY:Warsztat: Bezpieczne hostowanie aplikacji na dockerze
@@ -403,7 +403,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220428T161500Z
-UID:fae8e81c-3766-4711-9a9d-16a7d9853cce
+UID:493258c0-b145-4996-99b4-95eb3e061aa6
 DTSTART;TZID=Europe/Warsaw:20220512T181500
 DTEND;TZID=Europe/Warsaw:20220512T201500
 SUMMARY:IRL hacking with hardware 2
@@ -412,7 +412,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20220414T161500Z
-UID:fc1f7b22-f5cb-4483-9b8b-8c9d08ee0068
+UID:4c5514b7-4d4a-4ee3-a1a5-7f381c3363f9
 DTSTART;TZID=Europe/Warsaw:20220428T181500
 DTEND;TZID=Europe/Warsaw:20220428T201500
 SUMMARY:IRL hacking with hardware
@@ -421,7 +421,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20211230T171500Z
-UID:425cb295-870b-4e0f-83bf-64f515234a90
+UID:c2a77f36-04a2-4bcf-b5d6-89317657c382
 DTSTART;TZID=Europe/Warsaw:20220113T181500
 DTEND;TZID=Europe/Warsaw:20220113T201500
 SUMMARY:Automating clusters of servers with ansible
@@ -430,7 +430,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20211207T171500Z
-UID:fcd15154-e393-49e7-a10b-e0f3e4050f61
+UID:f60d19f6-2605-4e1e-8b51-c315fbc60370
 DTSTART;TZID=Europe/Warsaw:20211221T181500
 DTEND;TZID=Europe/Warsaw:20211221T201500
 SUMMARY:Christmas hacking CTF + presentation form
@@ -439,7 +439,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20211202T171500Z
-UID:b2c33f12-8d4e-4cfc-9a10-b9206a20f624
+UID:c80befcd-c514-42be-8ff2-af9604bf853a
 DTSTART;TZID=Europe/Warsaw:20211216T181500
 DTEND;TZID=Europe/Warsaw:20211216T201500
 SUMMARY:Having fun with Log4J - how to hack the internet
@@ -448,7 +448,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20211104T171500Z
-UID:ba301fb8-eee1-4738-9521-88599e1c3dac
+UID:a9948ad4-811b-4f39-862c-5117f8e2b926
 DTSTART;TZID=Europe/Warsaw:20211118T181500
 DTEND;TZID=Europe/Warsaw:20211118T201500
 SUMMARY:AW CTF writeups
@@ -457,7 +457,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20211021T161500Z
-UID:438bb3fa-5891-44c5-b453-f8a0a871ae8f
+UID:0d7ae092-b83f-422a-9bae-591542a60acc
 DTSTART;TZID=Europe/Warsaw:20211104T181500
 DTEND;TZID=Europe/Warsaw:20211104T201500
 SUMMARY:Introduction to Science Club
@@ -466,7 +466,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210504T161500Z
-UID:d8c86a12-1ace-4861-8072-63ed9c1ad0f6
+UID:2417e2d7-69f5-4cb7-9390-648a3038f44f
 DTSTART;TZID=Europe/Warsaw:20210518T181500
 DTEND;TZID=Europe/Warsaw:20210518T201500
 SUMMARY:How (not) to organize a CTF?
@@ -475,7 +475,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210503T161500Z
-UID:9606e317-ccad-4245-a63e-f9fbdd011bb6
+UID:f76397c9-ed3f-4906-aa7f-9e7f663b8292
 DTSTART;TZID=Europe/Warsaw:20210517T181500
 DTEND;TZID=Europe/Warsaw:20210517T201500
 SUMMARY:Web Exploitation (SSRF) - workshop 4
@@ -484,7 +484,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210427T161500Z
-UID:f93d5795-fc16-494e-adba-c3a0a14b4c06
+UID:d73542c0-9872-4545-9515-3fcea438fbed
 DTSTART;TZID=Europe/Warsaw:20210511T181500
 DTEND;TZID=Europe/Warsaw:20210511T201500
 SUMMARY:Surprise encryption - story of a certain attack
@@ -493,7 +493,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210412T161500Z
-UID:a00d0d86-ddc0-47af-8281-b8048b318062
+UID:49a885a6-1d13-4cbb-87d9-f11c20130e73
 DTSTART;TZID=Europe/Warsaw:20210426T181500
 DTEND;TZID=Europe/Warsaw:20210426T201500
 SUMMARY:Web Exploitation (SQL injections) - workshop 3
@@ -502,7 +502,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210406T161500Z
-UID:4ecadb72-1563-4eb0-bd08-74747a0d81d5
+UID:b0cc3dfc-8357-4293-8c52-a7ccf25f2b1e
 DTSTART;TZID=Europe/Warsaw:20210420T181500
 DTEND;TZID=Europe/Warsaw:20210420T201500
 SUMMARY:Docker - introduction to containerization
@@ -511,7 +511,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210329T161500Z
-UID:07b637d1-4e65-4e4b-af31-3c5be1421c8d
+UID:fc2611c6-4092-4c9e-a51c-442bf648b36a
 DTSTART;TZID=Europe/Warsaw:20210412T181500
 DTEND;TZID=Europe/Warsaw:20210412T201500
 SUMMARY:Basic use of Python for request automation
@@ -520,7 +520,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210323T171500Z
-UID:8b1e751c-3b37-4418-9d5f-7538a3cbd88c
+UID:adb220df-e594-45b8-8796-144356584981
 DTSTART;TZID=Europe/Warsaw:20210406T181500
 DTEND;TZID=Europe/Warsaw:20210406T201500
 SUMMARY:A few things about dynamic binary instrumentation
@@ -529,7 +529,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210322T171500Z
-UID:cdef40c6-0985-49db-b951-fbdd2d3d5c9f
+UID:7c25f0fa-abd8-4b7f-bd95-e2cebff2af0f
 DTSTART;TZID=Europe/Warsaw:20210405T181500
 DTEND;TZID=Europe/Warsaw:20210405T201500
 SUMMARY:Web Exploitation (SQL injections) - workshop 2
@@ -538,7 +538,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210316T171500Z
-UID:7e8babc9-aa5e-4a93-8aab-ca942a5bc6fb
+UID:9c16c459-cab8-4b30-95cd-f48fd8ee7977
 DTSTART;TZID=Europe/Warsaw:20210330T181500
 DTEND;TZID=Europe/Warsaw:20210330T201500
 SUMMARY:How to decrypt ransomware, or die trying
@@ -547,7 +547,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210315T171500Z
-UID:876b662b-26f7-4cdf-b91c-57d0a89a4796
+UID:dcfb3e31-c7c0-4e8b-be11-ef2c28bc193a
 DTSTART;TZID=Europe/Warsaw:20210329T181500
 DTEND;TZID=Europe/Warsaw:20210329T201500
 SUMMARY:Web Exploitation (SQL injections) - workshop 1
@@ -556,7 +556,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210309T171500Z
-UID:9e7f4e3d-1ec8-40d3-842e-5dfac6da5651
+UID:d74dbe94-3647-4ce6-85f4-e62fc8212f69
 DTSTART;TZID=Europe/Warsaw:20210323T181500
 DTEND;TZID=Europe/Warsaw:20210323T201500
 SUMMARY:Introduction to Web Exploitation
@@ -565,7 +565,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210223T171500Z
-UID:f92c521e-2a6f-4342-baf9-6d993bc64a48
+UID:401d71d2-a7c0-4839-a6c4-3d25c54e53af
 DTSTART;TZID=Europe/Warsaw:20210309T181500
 DTEND;TZID=Europe/Warsaw:20210309T201500
 SUMMARY:Introduction to Science Club
@@ -574,7 +574,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201203T171500Z
-UID:d6447d5e-b459-4b08-b63d-a891d0c63f96
+UID:c5322c49-d486-41c8-a105-b70d74558ea1
 DTSTART;TZID=Europe/Warsaw:20201217T181500
 DTEND;TZID=Europe/Warsaw:20201217T201500
 SUMMARY:Jak mogłem sterować polskim przemysłem?
@@ -583,7 +583,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201130T171500Z
-UID:a62f7106-e8ce-4796-a491-cce9c8ff928f
+UID:d17b5a7d-c6b4-4098-9b84-d363a875dbf2
 DTSTART;TZID=Europe/Warsaw:20201214T181500
 DTEND;TZID=Europe/Warsaw:20201214T201500
 SUMMARY:Web Exploitation - workshop 1
@@ -592,7 +592,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201116T171500Z
-UID:737afc51-ee9b-4264-a301-7a2313236113
+UID:aa2e9b66-ca5f-4c80-a924-a150f46833c0
 DTSTART;TZID=Europe/Warsaw:20201130T181500
 DTEND;TZID=Europe/Warsaw:20201130T201500
 SUMMARY:Binary Exploitation - workshop 3
@@ -601,7 +601,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201112T171500Z
-UID:af274d58-646b-482e-bd48-f304abef6cc9
+UID:ab91cfdc-bf60-4231-875c-ce320061e1df
 DTSTART;TZID=Europe/Warsaw:20201126T181500
 DTEND;TZID=Europe/Warsaw:20201126T201500
 SUMMARY:Summary of project ideas
@@ -610,7 +610,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201109T171500Z
-UID:e4a1da93-2ef5-4165-9f77-646452b7b136
+UID:9c4c3a56-833f-48c9-8241-b6361544443c
 DTSTART;TZID=Europe/Warsaw:20201123T181500
 DTEND;TZID=Europe/Warsaw:20201123T201500
 SUMMARY:Binary Exploitation - workshop 2
@@ -619,7 +619,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201105T171500Z
-UID:c963d6e3-4ee2-470f-936a-08d153a6807d
+UID:b1fab12f-4c37-4c4e-8e5e-c068bb0e6799
 DTSTART;TZID=Europe/Warsaw:20201119T181500
 DTEND;TZID=Europe/Warsaw:20201119T201500
 SUMMARY:A few stories about virtual machine introspection and malware monitoring
@@ -628,7 +628,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201102T171500Z
-UID:e39cfa3a-abff-44c1-8c38-f46e5420ef80
+UID:baaf6137-5528-4ea5-8692-b8790d4b6299
 DTSTART;TZID=Europe/Warsaw:20201116T181500
 DTEND;TZID=Europe/Warsaw:20201116T201500
 SUMMARY:Binary Exploitation - workshop 1
@@ -637,7 +637,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201029T171500Z
-UID:b7875787-2c7b-4a4c-bbdc-8f3246b86e29
+UID:c8500870-e30a-43da-a6f3-dbd642aca3ed
 DTSTART;TZID=Europe/Warsaw:20201112T181500
 DTEND;TZID=Europe/Warsaw:20201112T201500
 SUMMARY:Open Arena (member presentations)
@@ -646,7 +646,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201026T171500Z
-UID:e3d1a20f-9b8a-4b6f-8174-e74e26ab6bf1
+UID:003cc14b-c74f-4529-b563-4b400aa8d18d
 DTSTART;TZID=Europe/Warsaw:20201109T181500
 DTEND;TZID=Europe/Warsaw:20201109T201500
 SUMMARY:Reverse Engineering - workshop 2
@@ -655,7 +655,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201022T161500Z
-UID:e5e58dc5-70f8-4e9e-9918-21ce58ddba91
+UID:a16ee9c4-a738-45b8-9d18-db8d3f962b2b
 DTSTART;TZID=Europe/Warsaw:20201105T181500
 DTEND;TZID=Europe/Warsaw:20201105T201500
 SUMMARY:Wide view on Cybersecurity landscape - challenges and solutions
@@ -664,7 +664,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201019T161500Z
-UID:2b6588d0-98a4-4a75-ace3-db80e7070fb4
+UID:dc37dea8-665c-420e-b1ee-20132d91e330
 DTSTART;TZID=Europe/Warsaw:20201102T181500
 DTEND;TZID=Europe/Warsaw:20201102T201500
 SUMMARY:Introduction to x86 assembly
@@ -673,7 +673,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201015T161500Z
-UID:158a4d9d-8ca0-4e87-9a84-2dbeea1ffb3a
+UID:5bf6fe69-4d41-4463-bc27-9c8aa790bd2c
 DTSTART;TZID=Europe/Warsaw:20201029T181500
 DTEND;TZID=Europe/Warsaw:20201029T201500
 SUMMARY:What do we know for sure?
@@ -682,7 +682,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201008T161500Z
-UID:6f749c8c-3a6a-46e5-8b0a-f9f2670c3a7a
+UID:71b1f420-5369-4536-96e2-89c73dddd2e6
 DTSTART;TZID=Europe/Warsaw:20201022T181500
 DTEND;TZID=Europe/Warsaw:20201022T201500
 SUMMARY:Introduction to Python
@@ -691,7 +691,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20201001T161500Z
-UID:0c4c06a4-c2db-43b6-81c4-262de70aad33
+UID:b47ee0fd-4f1b-4673-a6ba-a91c5014754b
 DTSTART;TZID=Europe/Warsaw:20201015T181500
 DTEND;TZID=Europe/Warsaw:20201015T201500
 SUMMARY:Reverse Engineering - workshop 1
@@ -700,7 +700,7 @@ DESCRIPTION:Spotkanie koła KNCyber\n\nBieżące informacje i szczegóły na ser
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20200924T161500Z
-UID:4e92b5d3-4974-40df-a749-cab862dd8e6e
+UID:4643d58e-6e9f-4984-b037-6ea4b03dfc6d
 DTSTART;TZID=Europe/Warsaw:20201008T181500
 DTEND;TZID=Europe/Warsaw:20201008T201500
 SUMMARY:Introduction to Science Club
